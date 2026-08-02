@@ -1,0 +1,62 @@
+.App {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: system-ui, sans-serif;
+}
+
+.card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 32px 40px;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
+}
+
+h1 {
+  margin: 0 0 8px;
+}
+
+.status {
+  margin: 0 0 20px;
+  color: #555;
+  font-weight: 500;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 80px);
+  grid-template-rows: repeat(3, 80px);
+  gap: 6px;
+  margin-bottom: 24px;
+}
+
+.square {
+  font-size: 32px;
+  font-weight: bold;
+  background: #f4f4f4;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.square:hover {
+  background: #e6e6e6;
+}
+
+.square.winning {
+  background: #b7f0c4;
+}
+
+.btn-primary {
+  padding: 10px 20px;
+  font-size: 15px;
+  font-weight: 500;
+  border: none;
+  border-radius: 8px;
+  background-color: #222;
+  color: #fff;
+  cursor: pointer;
+}
