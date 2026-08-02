@@ -17,8 +17,6 @@ Inspired by common React interview-project lists (accordions, sliders, finders, 
 | [`weather-app`](./weather-app) | <img src="./weather-app/public/preview.png" width="140"/> | Current weather lookup by city name | Chained API calls (geocoding → forecast) | [Demo](https://project8weatherapp.netlify.app/) |
 | [`food-recipe-app`](./food-recipe-app) | <img src="./food-recipe-app/public/preview.png" width="140"/> | Recipe search with a detail modal | Lifting state up, modal patterns | [Demo](https://project2foodrecipeapp.netlify.app/) |
 
-> **Note:** Preview thumbnails and demo links above are placeholders. Add each project's screenshot to its own `public/` folder (matching the filenames referenced in the table), and swap `[Demo](#)` for the real deployed URL once you host it — [Vercel](https://vercel.com) or [Netlify](https://netlify.com) both deploy a Vite app in a couple of clicks, for free.
-
 ## Getting started with any project
 
 Each folder is a standalone Vite app. To run one:
