@@ -1,0 +1,82 @@
+.App {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  transition: background-color 0.3s ease;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 16px;
+  padding: 32px 40px;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  min-width: 280px;
+}
+
+.label {
+  font-size: 14px;
+  color: #555;
+  margin: 0;
+}
+
+.hex {
+  font-size: 32px;
+  margin: 8px 0 20px;
+  font-family: monospace;
+  letter-spacing: 1px;
+}
+
+.buttons {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+
+.btn-primary,
+.btn-secondary {
+  padding: 10px 20px;
+  font-size: 15px;
+  font-weight: 500;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn-primary {
+  border: none;
+  background-color: #222;
+  color: #fff;
+}
+
+.btn-secondary {
+  border: 1px solid #222;
+  background-color: transparent;
+}
+
+.history {
+  margin-top: 24px;
+}
+
+.history-label {
+  font-size: 12px;
+  color: #666;
+  margin-bottom: 8px;
+}
+
+.swatches {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+}
+
+.swatch {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 2px solid white;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.3);
+  cursor: pointer;
+}
