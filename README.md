@@ -8,14 +8,14 @@ Inspired by common React interview-project lists (accordions, sliders, finders, 
 
 | Project | Preview | Description | Key concepts | Live Demo |
 |---|---|---|---|---|
-| [`random-color-app`](./random-color-app) | <img src="./random-color-app/public/preview.png" width="140"/> | Generates random hex colors with a click, keeps recent history | `useState`, controlled state | [Demo](#) |
-| [`qr-code-generator`](./qr-code-generator) | <img src="./qr-code-generator/public/preview.png" width="140"/> | Turns any text/URL into a downloadable QR code | Third-party libraries, canvas, refs | [Demo](#) |
-| [`github-profile-finder`](./github-profile-finder) | <img src="./github-profile-finder/public/preview.png" width="140"/> | Looks up a GitHub user's public profile | Fetch API, loading/error states | [Demo](#) |
-| [`tic-tac-toe`](./tic-tac-toe) | <img src="./tic-tac-toe/public/preview.png" width="140"/> | Classic 2-player game with win/draw detection | Derived state, pure logic functions | [Demo](#) |
-| [`accordion`](./accordion) | <img src="./accordion/public/preview.png" width="140"/> | FAQ-style expandable list, single or multi-open | Controlled child components, CSS transitions | [Demo](#) |
-| [`image-slider`](./image-slider) | <img src="./image-slider/public/preview.png" width="140"/> | Image carousel with arrows, dots, and autoplay | `useEffect`, `setInterval`, cleanup functions | [Demo](#) |
-| [`weather-app`](./weather-app) | <img src="./weather-app/public/preview.png" width="140"/> | Current weather lookup by city name | Chained API calls (geocoding → forecast) | [Demo](#) |
-| [`food-recipe-app`](./food-recipe-app) | <img src="./food-recipe-app/public/preview.png" width="140"/> | Recipe search with a detail modal | Lifting state up, modal patterns | [Demo](#) |
+| [`random-color-app`](./random-color-app) | <img src="./random-color-app/public/preview.png" width="140"/> | Generates random hex colors with a click, keeps recent history | `useState`, controlled state | [Demo](https://project6randomcolorapp.netlify.app/) |
+| [`qr-code-generator`](./qr-code-generator) | <img src="./qr-code-generator/public/preview.png" width="140"/> | Turns any text/URL into a downloadable QR code | Third-party libraries, canvas, refs | [Demo](https://project5qrcodegenerator.netlify.app/) |
+| [`github-profile-finder`](./github-profile-finder) | <img src="./github-profile-finder/public/preview.png" width="140"/> | Looks up a GitHub user's public profile | Fetch API, loading/error states | [Demo](https://project3githubprofilefinder.netlify.app/) |
+| [`tic-tac-toe`](./tic-tac-toe) | <img src="./tic-tac-toe/public/preview.png" width="140"/> | Classic 2-player game with win/draw detection | Derived state, pure logic functions | [Demo](https://project7tictactoe.netlify.app/) |
+| [`accordion`](./accordion) | <img src="./Accordion/public/preview.png" width="140"/> | FAQ-style expandable list, single or multi-open | Controlled child components, CSS transitions | [Demo](https://project1accordian.netlify.app/) |
+| [`image-slider`](./image-slider) | <img src="./image-slider/public/preview.png" width="140"/> | Image carousel with arrows, dots, and autoplay | `useEffect`, `setInterval`, cleanup functions | [Demo](https://project4imageslider.netlify.app/) |
+| [`weather-app`](./weather-app) | <img src="./weather-app/public/preview.png" width="140"/> | Current weather lookup by city name | Chained API calls (geocoding → forecast) | [Demo](https://project8weatherapp.netlify.app/) |
+| [`food-recipe-app`](./food-recipe-app) | <img src="./food-recipe-app/public/preview.png" width="140"/> | Recipe search with a detail modal | Lifting state up, modal patterns | [Demo](https://project2foodrecipeapp.netlify.app/) |
 
 > **Note:** Preview thumbnails and demo links above are placeholders. Add each project's screenshot to its own `public/` folder (matching the filenames referenced in the table), and swap `[Demo](#)` for the real deployed URL once you host it — [Vercel](https://vercel.com) or [Netlify](https://netlify.com) both deploy a Vite app in a couple of clicks, for free.
 
