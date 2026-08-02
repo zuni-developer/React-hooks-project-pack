@@ -1,0 +1,63 @@
+.App {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: system-ui, sans-serif;
+}
+
+.card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 32px 40px;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  min-width: 280px;
+}
+
+.label {
+  font-size: 14px;
+  color: #555;
+  margin: 0 0 16px;
+}
+
+.qr-form {
+  display: flex;
+  gap: 8px;
+}
+
+.qr-input {
+  flex: 1;
+  padding: 10px 12px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.btn-primary,
+.btn-secondary {
+  padding: 10px 20px;
+  font-size: 15px;
+  font-weight: 500;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn-primary {
+  border: none;
+  background-color: #222;
+  color: #fff;
+}
+
+.btn-secondary {
+  border: 1px solid #222;
+  background-color: transparent;
+  margin-top: 16px;
+}
+
+.qr-result {
+  margin-top: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
